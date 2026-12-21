@@ -1,0 +1,9 @@
+/build/
+/node_modules/
+/dist/**/*.exe
+/dist/*.zip
+/.vs/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
